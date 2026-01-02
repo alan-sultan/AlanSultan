@@ -533,9 +533,8 @@ export default function Portfolio() {
                       { name: "Python", level: 90, note: "" },
                       { name: "JavaScript/React", level: 82, note: "" },
                       { name: "PHP", level: 78, note: "Developed a Travel Booking System" },
-                      { name: "HTML/CSS", level: 85, note: "" },
+                      { name: "Node.js/Next.js", level: 85, note: "" },
                       { name: "Data Structures & Algorithms", level: 88, note: "" },
-                      { name: "Object-Oriented Programming", level: 85, note: "" },
                     ].map((skill, index) => (
                       <motion.div
                         key={skill.name}
@@ -770,31 +769,43 @@ export default function Portfolio() {
                           <FolderOpen className="w-5 h-5 text-orange-600 dark:text-orange-400" />
                         </div>
                         <CardTitle className="text-lg text-slate-900 dark:text-white">
-                          Inventory Management System
+                          Telegram Gym Bot & Admin Dashboard
                         </CardTitle>
                       </div>
                     </div>
                   </CardHeader>
                   <CardContent>
                     <p className="text-slate-600 dark:text-slate-400 mb-4">
-                      A comprehensive inventory management solution for businesses to track products, manage orders, and
-                      maintain customer relationships.
+                      Multi-tenant gym management platform that unifies Telegram automation, secure check-ins, and a
+                      responsive admin dashboard in a single deployment.
                     </p>
                     <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400 mb-4">
-                      <li>• Product catalog management with categories and pricing</li>
-                      <li>• Order processing and status tracking system</li>
-                      <li>• Customer database with purchase history</li>
-                      <li>• Inventory alerts and reporting features</li>
+                      <li>• Built a Node.js + Express + TypeScript backend with JWT auth to isolate tenant data securely.</li>
+                      <li>• Developed a Telegraf bot for member account linking, QR-based check-in/out, and live status pings.</li>
+                      <li>• Implemented a Next.js admin dashboard backed by PostgreSQL + Prisma for member and attendance ops.</li>
+                      <li>• Added role-based access controls so distributed staff manage branches without leaking sensitive data.</li>
                     </ul>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="secondary" className="text-xs">
-                        Java
+                        Node.js
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        MySQL
+                        Express
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        JavaFX
+                        TypeScript
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        Telegraf
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        Next.js
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        Prisma
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        PostgreSQL
                       </Badge>
                     </div>
                   </CardContent>
@@ -824,34 +835,46 @@ export default function Portfolio() {
                           <FolderOpen className="w-5 h-5 text-blue-600 dark:text-blue-400" />
                         </div>
                         <CardTitle className="text-lg text-slate-900 dark:text-white">
-                          Hotel Room Reservation System
+                          Event Management System
                         </CardTitle>
                       </div>
                     </div>
                   </CardHeader>
                   <CardContent>
                     <p className="text-slate-600 dark:text-slate-400 mb-4">
-                      A web-based hotel management system that allows customers to search, book, and manage room
-                      reservations with real-time availability.
+                      Production-ready event platform where Telegram ticket sales plug directly into a secure, web-based
+                      operations console.
                     </p>
                     <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400 mb-4">
-                      <li>• Room search and booking with availability calendar</li>
-                      <li>• Customer profile management and booking history</li>
-                      <li>• Payment processing and confirmation system</li>
-                      <li>• Admin dashboard for hotel management</li>
+                      <li>• Delivered a TypeScript Node.js + Express backend with JWT auth, payment verification, and BullMQ jobs.</li>
+                      <li>• Issued HMAC-signed QR tickets and background tasks that keep revenue and capacity data in sync.</li>
+                      <li>• Built a Telegraf bot for discovery, purchasing, payment confirmation, and automated ticket delivery.</li>
+                      <li>• Implemented a Next.js 14 admin dashboard with camera-based QR scanning, analytics, and Dockerized deploys on PostgreSQL + Redis.</li>
                     </ul>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="secondary" className="text-xs">
-                        HTML/CSS
+                        Node.js
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        JavaScript
+                        Express
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        PHP
+                        TypeScript
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        MySQL
+                        Telegraf
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        Next.js 14
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        PostgreSQL
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        Redis
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        BullMQ
                       </Badge>
                     </div>
                   </CardContent>
@@ -941,14 +964,14 @@ export default function Portfolio() {
                   </CardHeader>
                   <CardContent>
                     <p className="text-slate-600 dark:text-slate-400 mb-4">
-                      A comprehensive travel booking platform that allows users to search, compare, and book flights,
-                      hotels, and travel packages.
+                      Full-featured travel agency platform supporting bookings, payments, and comprehensive admin
+                      operations in production-like environments.
                     </p>
                     <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400 mb-4">
-                      <li>• Flight and hotel search with price comparison</li>
-                      <li>• User registration and booking management</li>
-                      <li>• Payment gateway integration</li>
-                      <li>• Travel package recommendations</li>
+                      <li>• PHP + MySQL application with role-based authentication for users and admins.</li>
+                      <li>• End-to-end booking and payment workflows with dynamic pricing and email confirmations.</li>
+                      <li>• Admin dashboard to manage packages, users, bookings, and newsletters securely.</li>
+                      <li>• Built support ticketing and cancellation handling to maintain customer trust.</li>
                     </ul>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="secondary" className="text-xs">
@@ -958,10 +981,10 @@ export default function Portfolio() {
                         MySQL
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        Bootstrap
+                        Tailwind CSS
                       </Badge>
                       <Badge variant="secondary" className="text-xs">
-                        JavaScript
+                        Stripe
                       </Badge>
                     </div>
                   </CardContent>
